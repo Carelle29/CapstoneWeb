@@ -1,0 +1,143 @@
+INTRODUCTION
+1.1 Project Context
+The construction industry in our country has a significant impact on our economic growth by developing more infrastructures that also create jobs for the people. Many businesses in this industry are still reliant on manual processes leading to a very slow development. The construction industry is one of the most competitive industries in developing and maintaining sustainability. Construction companies must be more efficient and productive with their process as the client's needs quickly change and buildings tend to be more complex (Abdulhafedh, 2021).
+
+The continuous development of the construction industry leads to a lot of changes like the design and choice of materials in every project. At present, the demand for materials such as glass and aluminum has increased as these materials are commonly used in modern-day infrastructures. According to the study conducted by Butler and Hooper in 2019, the demand for glass products has increased globally from 2014. As the years passed by, the construction industry was able to go through constant changes and manage to make a transition from manual to digitalized. Due to the lack of innovation investments, it affects the productivity of the industry and slows down the adoption of digital technology. It is also because of its complex nature, structural separation, unique project characteristics and constrained collaboration that slows down the development of the construction industry.
+
+In the construction industry, it is important to properly manage the inventory to ensure that there is no shortage of materials. Inventory management is one of the common problems faced by small to medium-sized businesses (Erameha and Odoh, 2021). The traditional inventory management methods are inefficient because they are labor intensive and prone to errors. In order to balance the supply chain and satisfy the customer needs, it is important to have accurate inventory tracking. By implementing automated inventory management will help the business avoid overstocking or stock-outs. With the use of AI technology will increase the inventory transparency that will help in making decision about stock placement and reordering. The integration of AI technology in inventory management is important for improving supply chain effectiveness which helps in planning and reducing waste (Nishar, S., 2024). Inventory management has a significant role in completing a construction project on time. It helps businesses to manage their inventory, keeping track of it from the manufacturing and sales (Erameha and Odoh, 2021).
+
+To project success, it is important to keep track of its progress especially for a construction business that handles multiple projects. The construction project management involves managing the whole process which aims to achieve its cost, time, and quality objectives. It can be achieved through having effective planning and control measures from the start of the project until its completion (Tong & Wang, 2021). Applying a system that keeps track of the progress will be beneficial as it helps monitor not only the current project status but also identify potential delays, allocate resources efficiently, and ensure timely completion. Productivity as an aspect of sustainability has a direct positive impact on both time and cost of a construction project and may thus subsidize some elements of sustainability, particularly economic sustainability and reduce time and cost of the project (Vivek et al., 2023).
+
+1.2 Purpose and Description
+The primary beneficiaries of this study are the clients, administrators, and suppliers of Imagenetion Glass and Aluminum Supplies Trading, and researchers. The system will serve as a digital bridge that simplifies the interactions and transactions between the stakeholders.
+
+For clients, it centralizes the ordering and scheduling process which allows the clients to seamlessly browse all available services, place orders, and schedule the installation. To ensure transparency throughout the project lifecycle, the implementation of automated notification will allow the clients to track the real-time status of the project.
+
+For administrators, it will help minimize the error that may occur in manual record management by allowing them to track the inventory and project schedules, and manage client communication. The Administrators can monitor stock levels, approve orders, and coordinate deliveries efficiently to ensure that the materials are always available. The system integrated automated notifications to alert admins of the pending task, low inventory levels, and deadlines which helps in reducing the project delays and improving workflow.
+
+For suppliers, the real-time monitoring of inventory consumption and client purchasing trends will give them accurate demand forecasts. The problem with overstocking or shortages can be prevented with an optimized material supply chain that gives insight about demands. The suppliers will be able to reduce waste, prevent material loss, and enhance cost efficiency if a proper material flow is maintained.
+
+For researchers, it can be used as a valuable reference for future system enhancements and academic research. It will help develop a more functional system through analyzing the design which allows the researchers to make improvements to adapt the technological advancements and industry needs.
+
+1.3 Objectives of the Study
+General Objective:
+To develop ClearTrack, a system designed to streamline project management, inventory tracking, and client interactions for Imagenetion Glass and Aluminum Supplies Trading, enhancing operational efficiency in the glass and aluminum construction industry.
+
+Specific Objectives:
+
+Develop a client interface that allows users to manage their accounts and interact with business services.
+ 1.1 Enable user registration and authentication for secure access to client profiles.
+ 1.2 Allow clients to browse services, place orders, and request quotations based on their project needs.
+ 1.3 Provide a real-time project tracking feature to update clients on project progress, timelines, and milestones.
+ 1.4 Integrate an appointment scheduling system for installation and service requests.
+
+Design an administrative panel for efficient project, inventory, and communication management.
+ 2.1 Implement a dashboard for tracking active projects, pending orders, and completed tasks.
+ 2.2 Enable inventory monitoring and stock level updates to prevent shortages or overstocking.
+ 2.3 Develop a delivery scheduling system to optimize logistics and dispatch management.
+ 2.4 Provide an internal communication channel to facilitate seamless coordination between administrators and clients.
+
+Implement an automated alert system to enhance task management and customer engagement.
+ 3.1 Send notifications to administrators for pending approvals, project deadlines, and low inventory alerts.
+ 3.2 Provide real-time updates to clients regarding order status, project progress, and upcoming appointments.
+ 3.3 Integrate email and SMS notifications to ensure timely reminders and important alerts.
+ 3.4 Establish an automated chatbot assistant to handle common customer inquiries and updates.
+
+Integrate data analytics and report generation for improved decision-making and business performance.
+ 4.1 Develop data visualization tools to generate insights on project timelines, order trends, and customer preferences.
+ 4.2 Implement inventory analysis reports to track stock movement and optimize supply chain management.
+ 4.3 Generate performance reports for administrators to evaluate project efficiency and client satisfaction.
+ 4.4 Provide customizable reporting features to support business forecasting and strategic planning.
+
+1.4 Scope and Limitations
+ClearTrack: An Integrated Management System for Imagenetion Enterprise is a system designed to improve the business project management, inventory tracking, and client communication. The system features an interface that displays the services, location, and contact information. The client interface allows the users to register and access their accounts which also allows them to order materials, schedule for installation, track the project progress, and send feedback.
+
+The admin interface features an inventory management system that helps with monitoring and managing the inventory stock level. In the admin interface, features such as order approval, project scheduling, project monitoring, analytics, and report generation are included to help the business in streamlining the workflow and to gain insights of project progress. The system also implements a notification system that will alert the admin about project updates, low inventory levels, and pending projects that need approval.
+
+The system was limited to a specific business which means that it is not a universal solution for other businesses. It is due to the difference in their structure and workflow, which is why the system was designed exclusively for the Imagenetion Glass and Aluminum Supplies Trading to help them streamline their business operations. It also has no automated supplier integration, which means that the system doesn’t include automated restocking features or direct integration with supplier platforms. The administrators must manually update inventory levels and place orders with suppliers outside the system. And also its project tracking updates will need manual input updates from the admin, which may result in some delays with the progress updates.
+
+1.5 Project Goals
+Digitalize and streamline core operations of Imagenetion Enterprise
+
+Provide a centralized platform for clients, admins, and suppliers
+
+Ensure accurate inventory monitoring and forecasting
+
+Track project progress, deadlines, and client interactions
+
+Enable real-time communication and data-driven decision making
+
+1.6 System Functionalities
+Client-Side
+
+Account registration, login, forgot password (SMS/Email)
+
+View company services, location, contact info
+
+Place orders and request quotations
+
+Schedule installation and delivery
+
+Track project progress and receive updates
+
+Cancel projects with valid reasons
+
+Submit feedback
+
+View total expense breakdown
+
+Logout
+
+Admin-Side
+
+Login and dashboard analytics
+
+Inventory monitoring and manual restocking
+
+Order approval, scheduling, and progress tracking
+
+Upload before-and-after photos
+
+Low-stock and deadline alerts
+
+Read and manage client feedback
+
+Generate PDF/Excel reports
+
+View client locations via map
+
+Notification system (email/SMS)
+
+Chatbot integration for common queries
+
+1.7 Required Files
+Filename	Purpose
+index.php	Landing page
+login.php	Login functionality
+register.php	New client registration
+home.php	Client dashboard
+dashboard.php	Admin panel overview
+order.php	Ordering module
+inventory.php	Admin inventory control
+feedback.php	Client feedback system
+schedule.php	Scheduling module
+project_status.php	Project tracking
+report.php	Analytics and report generation
+connection.php	DB connection
+authenticate.php	Auth session handler
+notification.php	Email/SMS notifier
+chatbot.php	Chatbot module
+maps.php	Client location map
+logout.php	Logout functionality
+
+1.8 Technical Specifications
+Category	Details
+Frontend	HTML5, CSS3, JavaScript, Bootstrap 5
+Backend	Core PHP (v7.4+), MySQL
+Database	MySQL with normalized structure
+APIs/Libraries	PHPMailer, Twilio (SMS), TCPDF, Google Maps API
+Hosting	XAMPP (Dev), PHP Hosting (Deployment)
+Security	Input validation, session handling, SQL injection prevention
+Notification	Real-time via Email/SMS
+Analytics	Graphs, project summaries, inventory stats
+Documentation	Auto-generated PDF/Excel reports
